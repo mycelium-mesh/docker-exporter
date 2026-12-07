@@ -1,0 +1,6 @@
+# Для deploy/Dockerfile вместо .dockerignore в корне (тот исключает src/):
+# в контекст — только исходники
+*
+!Cargo.toml
+!Cargo.lock
+!src/
