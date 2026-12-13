@@ -37,5 +37,5 @@ export ANSIBLE_DEPLOY ?= deploy-remote
 export REGISTRY_PASSWORD ?= $(shell sed -n 's/^registry_login_password: *"\{0,1\}\([^"]*\)"\{0,1\} *$$/\1/p' $(ANSIBLE_DIR)/group_vars/all/local.yml 2>/dev/null)
 
 .PHONY: release
-release: ## Собрать, загрузить в registry и обновить экспортер (LIMIT=controlplane — часть узлов), только из коммита
+release: ## Собрать, загрузить в registry и обновить экспортер (LIMIT=controlplane — часть узлов)
 	./release.sh
